@@ -3,7 +3,7 @@
  * E agora, realize as tarefas abaixo!
 # Tarefas:
 ## Tarefa 1  
- Localize e selecione a UFSM utilizando o item de busca!
+ Localize e selecione a UFSM utilizando a caixa de busca!
 ## Tarefa 2  
  Clicando nos anos logo abaixo do gráfico, verifique qual foi o menor IGC Contínuo (Atual)!
 ## Tarefa 3
